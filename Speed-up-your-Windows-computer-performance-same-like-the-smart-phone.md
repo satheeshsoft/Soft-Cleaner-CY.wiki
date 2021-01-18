@@ -1,0 +1,2 @@
+Welcome to the Soft-Cleaner-CY wiki!
+[Soft Cleaner](https://softcleaner.in/live-analysis) is (License: Free) very highly powerful computer optimization software. Speed up your Windows computer performance same like the smart phone, ensure cyber security, some more free disk space and stability in system resources utilization without adding extra hardware components and without tweaking your computer.
